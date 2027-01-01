@@ -9,7 +9,7 @@ const greeting = {
   photo: require("./assets/images/profile.jpg"),
   title: "Hi, I'm Ephraim",
   subTitle:
-    "Software engineer at AT&T Labs building high-concurrency data systems in Java, Kafka, and Snowflake. Georgia Tech computer science graduate based in Atlanta.",
+    "Software engineer at AT&T Labs building data pipelines that process billions of records a day with Airflow, Snowflake, and Kafka. Georgia Tech computer science graduate based in the San Francisco Bay Area.",
   resumeLink:
     "https://ephraim-kwon-resume-bucket.s3.us-east-2.amazonaws.com/Ephraim_Kwon_Resume.pdf", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
@@ -33,7 +33,7 @@ const skillsSection = {
   title: "What I do",
   subTitle: "Backend, data, and full-stack development",
   skills: [
-    "Data processing: high-concurrency Java systems using multithreading, real-time sockets, and Kafka",
+    "Data engineering: pipelines in Airflow, Snowflake, Kafka, and Go, and high-concurrency systems in Java",
     "Full-stack development: web and mobile apps, from a React and Python AI chatbot to a cross-platform app for a nonprofit",
     "Cloud: this site runs on AWS, using S3, CloudFront, and a Go Lambda backed by DynamoDB"
   ],
@@ -41,11 +41,11 @@ const skillsSection = {
   softwareSkills: [
     {
       category: "Languages",
-      skills: ["Java", "Python", "Go", "JavaScript", "SQL", "Shell"]
+      skills: ["Java", "Python", "Go", "JavaScript", "TypeScript", "SQL", "Shell"]
     },
     {
       category: "Data",
-      skills: ["Kafka", "Snowflake", "Oracle", "PostGresSQL", "NoSQL"]
+      skills: ["Airflow", "Snowflake", "Kafka", "Oracle", "PostgreSQL", "NoSQL"]
     },
     {
       category: "Web",
@@ -80,16 +80,17 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Sr Specialist Member of Technical Staff",
+      role: "Senior Specialist Member of Technical Staff",
       company: "AT&T Labs",
       companylogo: require("./assets/images/att.png"),
       date: "September 2024 – Present",
-      desc: "High-concurrency data processing systems",
+      desc: "Data pipelines for AT&T core networks",
       descBullets: [
-        "Design and deploy Airflow DAGs to orchestrate data pipelines for processing and storing large volumes of data from ATT Core Mobility and IoT networks",
-        "Build high-concurrency bulk data processing systems in Java using multithreading and real-time socket programming",
-        "Process and store large volumes of data with Kafka, Snowflake, Oracle SQL, and NoSQL databases",
-        "Automate processes with Python, and shell scripts"
+        "Design, test, and deploy Apache Airflow DAGs that process billions of records daily from multiple AT&T core networks",
+        "Reduced Snowflake compute cost, runtime, and warehouse size by rewriting metric calculations to run over hourly instead of 5-minute intervals",
+        "Rewrote a daily data pipeline in Go that updates over 500k database records, cutting runtime by over 15%",
+        "Created a Kafka consumer that parses network device alerts into Oracle, feeding a system that flags likely service issues for thousands of subscribers",
+        "Build high-concurrency bulk data processing systems in Java using multithreading and real-time socket programming"
       ]
     },
     {

@@ -8,6 +8,9 @@
 # testing
 /coverage
 
+# production build (GitHub Actions builds and deploys it)
+/build
+
 
 # misc
 .DS_Store
