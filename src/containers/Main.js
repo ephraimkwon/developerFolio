@@ -1,4 +1,4 @@
-import React, {useEffect, useState} from "react";
+import React from "react";
 import Header from "../components/header/Header";
 import Greeting from "./greeting/Greeting";
 import Skills from "./skills/Skills";
@@ -26,6 +26,7 @@ const Main = () => {
       <StyleProvider value={{isDark: isDark, changeTheme: changeTheme}}>
           <>
             <Header />
+            <main>
             <Greeting />
             <WorkExperience />
             <StartupProject />
@@ -33,6 +34,7 @@ const Main = () => {
             <Education />
             <Achievement />
             <Profile />
+            </main>
             <Footer />
             <ScrollToTopButton />
           </>

@@ -45,13 +45,6 @@
   margin-top: 4rem;
 }
 
-.contact-image-div > img {
-  max-width: 100%;
-  height: auto;
-  margin-left: 1.5rem;
-  margin-top: -4rem;
-}
-
 /* Media Query */
 @media (max-width: 1380px), (max-width: 768px) {
   .contact-title {
@@ -79,9 +72,5 @@
   .contact-detail,
   .contact-detail-email {
     font-size: 20px;
-  }
-
-  .contact-image-div {
-    display: none;
   }
 }

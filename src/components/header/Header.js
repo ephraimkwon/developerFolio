@@ -1,9 +1,8 @@
-import React, {useEffect, useState, useContext} from "react";
+import React, {useContext} from "react";
 import Headroom from "react-headroom";
 import "./Header.scss";
 import ToggleSwitch from "../ToggleSwitch/ToggleSwitch";
 import StyleContext from "../../contexts/StyleContext";
-import emoji from "react-easy-emoji";
 import {
   greeting,
   workExperiences,
@@ -15,40 +14,26 @@ import {
 
 function Header() {
   const {isDark} = useContext(StyleContext);
-  const [loading, setLoading] = useState(false);
-  const [views, setViews] = useState([]);
   const viewExperience = workExperiences.display;
   const viewProjects = bigProjects.display;
   const viewSkills = skillsSection.display;
   const viewAchievement = achievementSection.display;
   const viewResume = resumeSection.display && greeting.resumeLink;
-  useEffect(() => {
-    const loadViewCount = async () => {
-      // Show a loading icon until fetch completes
-      setLoading(true);
-      // Fetch response from Lambda
-      const response = await fetch("https://p3qm5i7wqxn2cc3dffe7oi5vwu0ckili.lambda-url.us-east-2.on.aws/");
-      // Store data form response into views
-      const views = await response.json()
-      setViews(views);
-      setLoading(false);
-    }
-    loadViewCount();
-  }, [])
-  // TODO: Add spinner animation for when page is fetching view count
   return (
     <Headroom>
       <header className={isDark ? "dark-menu header" : "header"}>
         <a href="/" className="logo">
-          <span className="grey-color"> &lt;</span>
-          <span className="logo-name">{greeting.username}</span>
-          <span className="grey-color">/&gt;</span>
+          {greeting.username}
         </a>
-        <input className="menu-btn" type="checkbox" id="menu-btn" />
+        <input
+          className="menu-btn"
+          type="checkbox"
+          id="menu-btn"
+          aria-label="Menu"
+        />
         <label
           className="menu-icon"
           htmlFor="menu-btn"
-          style={{color: "white"}}
         >
           <span className={isDark ? "navicon navicon-dark" : "navicon"}></span>
         </label>
@@ -87,20 +72,8 @@ function Header() {
           <li>
             <a href="#contact">Contact Me</a>
           </li>
-          <li>
-            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-            <a>
-              <ToggleSwitch />
-            </a>
-          </li>
-          <li>
-              <a>
-                View Count: 
-                {
-                  loading ? ("...") : (" " + views)
-                }
-                {emoji("👀")}
-              </a>
+          <li className="menu-control">
+            <ToggleSwitch />
           </li>
         </ul>
       </header>

@@ -2,24 +2,14 @@ import React, {useContext} from "react";
 import "./StartupProjects.scss";
 import Button from "../../components/button/Button";
 import {bigProjects, socialMediaLinks} from "../../portfolio";
-import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject() {
-  function openUrlInNewTab(url) {
-    if (!url) {
-      return;
-    }
-    var win = window.open(url, "_blank");
-    win.focus();
-  }
-
   const {isDark} = useContext(StyleContext);
   if (!bigProjects.display) {
     return null;
   }
   return (
-    <Fade bottom duration={1000} distance="20px">
       <div className="main" id="projects">
         <div>
           <h1 className="skills-heading">{bigProjects.title}</h1>
@@ -70,15 +60,17 @@ export default function StartupProject() {
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
                           return (
-                            <span
+                            <a
                               key={i}
                               className={
                                 isDark ? "dark-mode project-tag" : "project-tag"
                               }
-                              onClick={() => openUrlInNewTab(link.url)}
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
                             >
                               {link.name}
-                            </span>
+                            </a>
                           );
                         })}
                       </div>
@@ -96,6 +88,5 @@ export default function StartupProject() {
           />
         </div>
       </div>
-    </Fade>
   );
 }

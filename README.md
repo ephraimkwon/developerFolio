@@ -7,9 +7,7 @@ This repository hosts the code for my personal portfolio hosted on the AWS Cloud
 - [AWS](https://aws.amazon.com/)
 - [React](https://reactjs.org/)
 - [Golang](https://go.dev/)
-- [react-easy-emoji](https://github.com/appfigures/react-easy-emoji)
 - [react-headroom](https://github.com/KyleAMathews/react-headroom)
-- [color-thief](https://github.com/lokesh/color-thief)
 
 ## Sources
 

@@ -10,3 +10,4 @@
 *.pdf binary
 *.zip binary
 go_lambda/bootstrap binary
+*.jpg binary

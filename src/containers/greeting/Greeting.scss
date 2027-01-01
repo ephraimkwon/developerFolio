@@ -31,10 +31,9 @@
 }
 .button-greeting-div {
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
   margin-top: 20px;
-}
-.download-link-button {
-  text-decoration: none;
 }
 
 .greeting-text {
@@ -48,41 +47,18 @@
   line-height: 40px;
 }
 
+.greeting-main > .greeting-image-div {
+  flex: 0 0 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .greeting-image-div > img {
-  max-width: 100%;
+  width: 100%;
+  max-width: 320px;
   height: auto;
-}
-
-.wave-emoji {
-  animation-duration: 1.8s;
-  animation-iteration-count: infinite;
-  animation-name: wave;
-  display: inline-block;
-  transform-origin: 70% 70%;
-}
-
-@keyframes wave {
-  0% {
-    transform: rotate(0deg);
-  }
-  10% {
-    transform: rotate(-10deg);
-  }
-  20% {
-    transform: rotate(12deg);
-  }
-  30% {
-    transform: rotate(-10deg);
-  }
-  40% {
-    transform: rotate(9deg);
-  }
-  50% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(0deg);
-  }
+  border-radius: 50%;
 }
 
 /* Media Query */
@@ -96,7 +72,7 @@
 }
 @media (max-width: 768px) {
   .button-greeting-div {
-    justify-content: space-around;
+    justify-content: center;
   }
   .greeting-text {
     font-size: 30px;
@@ -108,10 +84,13 @@
     text-align: center;
   }
   .greeting-main {
-    display: block;
+    flex-direction: column;
   }
-  .greeting-image-div {
-    height: 256px;
+  .greeting-main > .greeting-image-div {
+    order: -1;
+  }
+  .greeting-image-div > img {
+    width: 180px;
   }
 }
 

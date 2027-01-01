@@ -12,6 +12,7 @@
   color: $textColorDark;
 }
 
+.dark-menu .logo,
 .dark-menu li a {
   color: $textColorDark !important;
 }
@@ -34,10 +35,6 @@
   overflow: hidden;
 }
 
-.grey-color {
-  color: $subTitle;
-}
-
 .header li a {
   display: block;
   padding: 15px 20px;
@@ -54,18 +51,16 @@
   display: block;
   flex: none;
   float: left;
-  font-size: 1.5em;
+  color: $textColor;
+  font-size: 1.25em;
+  font-weight: 700;
   text-decoration: none;
-  margin-top: 10px;
+  padding: 12px 0;
   line-height: normal;
 }
 
-.header .logo-name {
-  font-family: "Agustina Regular";
-  font-weight: bold;
-  font-variant-ligatures: no-common-ligatures;
-  -webkit-font-variant-ligatures: no-common-ligatures;
-  padding: 0 10px;
+.header .menu-control {
+  padding: 12px 20px;
 }
 
 /* menu */
@@ -73,6 +68,7 @@
 .header .menu {
   clear: both;
   max-height: 0;
+  visibility: hidden;
   transition: max-height 0.2s ease-out;
 }
 
@@ -132,12 +128,20 @@
 
 /* menu btn */
 
+/* Visually hidden, but still reachable by keyboard */
 .header .menu-btn {
-  display: none;
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.header .menu-btn:focus-visible ~ .menu-icon {
+  outline: 2px solid currentColor;
 }
 
 .header .menu-btn:checked ~ .menu {
   max-height: 486px;
+  visibility: visible;
 }
 
 .header .menu-btn:checked ~ .menu-icon .navicon {
@@ -170,7 +174,9 @@
   }
   .header .menu {
     max-height: none;
+    visibility: visible;
   }
+  .header .menu-btn,
   .header .menu-icon {
     display: none;
   }

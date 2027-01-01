@@ -2,7 +2,10 @@
 
 .footer-text {
   text-align: center;
-  color: $subTitle !important;
+}
+
+.footer-text a {
+  color: inherit;
 }
 
 .dark-mode {

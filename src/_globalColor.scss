@@ -10,21 +10,17 @@ $topButtonHover: #000;
 // text colors light theme
 $titleColor: #000000;
 $textColor: #000000;
-$subTitle: #868e96;
+$subTitle: #5f6670;
 $cardSubtitle: #666666;
 $talkCardSubTitle: #7f8287;
 $blogCardTitleColor: #262626;
 
 // text color dark theme
 $textColorDark: #ffffff;
+$subTitleDark: #c3c8cf;
 
 // toggle switch colors
-$toggleCheck: #2196f3;
 $toggleSwitchSliderBG: #ccc;
-
-// githubProfile specific colors
-$githubProfileCardLocationTS: #ffebcd;
-$githubProfileCardBorder: #6c63ff;
 
 // light background colors
 $lightBackground1: #fff;
@@ -43,19 +39,9 @@ $lightBoxShadowDarker: rgba(0, 0, 0, 0.3);
 $darkBoxShadow: #d9dbdf;
 $darkBoxShadow2: #ffffff;
 
-// linear gradients
-$experienceCardBlurredDivLG: linear-gradient(
-  rgba(0, 0, 0, 0.4),
-  rgba(0, 0, 0, 0.2)
-);
-$experienceCardBannerLG: linear-gradient(
-  rgba(0, 0, 0, 0.7),
-  rgba(0, 0, 0, 0.5)
-);
-
 // borders
 $lightBorder1: rgba(211, 211, 211, 0.397);
-$educationCardBorder: #a9a7f9;
+$educationCardBorder: $buttonHover;
 
 // hovers
 $achievementCertificateCardHoverDark: rgba(255, 255, 255, 0.2);
@@ -69,15 +55,3 @@ $appHeaderBG: #282c34;
 
 // misc colors
 $appLink: #09d3ac;
-
-// social media icons
-$faceBook: #3b5998;
-$linkedin: #0e76a8;
-$github: #333;
-$gitlab: #fca326;
-$google: #ea4335;
-$twitter: #1da1f2;
-$medium: #000;
-$stackoverflow: #f48024;
-$instagram: #c13584;
-$kaggle: #20beff;

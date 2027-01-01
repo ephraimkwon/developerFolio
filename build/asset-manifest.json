@@ -1,26 +1,23 @@
 {
   "files": {
-    "main.css": "/static/css/main.d37528bd.css",
-    "main.js": "/static/js/main.e2723752.js",
-    "static/css/990.c6a7ee28.chunk.css": "/static/css/990.c6a7ee28.chunk.css",
-    "static/js/990.f5e2de96.chunk.js": "/static/js/990.f5e2de96.chunk.js",
+    "main.css": "/static/css/main.56ff827d.css",
+    "main.js": "/static/js/main.e89d7c16.js",
+    "static/css/990.4fe1ba67.chunk.css": "/static/css/990.4fe1ba67.chunk.css",
+    "static/js/990.efeab1ce.chunk.js": "/static/js/990.efeab1ce.chunk.js",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/Georgia_Tech_seal.svg.png": "/static/media/Georgia_Tech_seal.svg.9ab3960b1765cb9f6f96.png",
-    "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/carries-closet.webp": "/static/media/carries-closet.9b4a5dea9c0b0b40b030.webp",
-    "static/media/manOnTable.svg": "/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
+    "static/media/profile.jpg": "/static/media/profile.ab70f74c11c68e320f78.jpg",
     "static/media/aws.png": "/static/media/aws.f2fd07b4fd64155ec49b.png",
     "static/media/NCR_Corporation_logo.svg.png": "/static/media/NCR_Corporation_logo.svg.a1efef16d6f914984865.png",
-    "static/media/contactMailDark.svg": "/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
-    "static/media/developerActivity.svg": "/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
     "index.html": "/index.html",
-    "main.d37528bd.css.map": "/static/css/main.d37528bd.css.map",
-    "main.e2723752.js.map": "/static/js/main.e2723752.js.map",
-    "990.c6a7ee28.chunk.css.map": "/static/css/990.c6a7ee28.chunk.css.map",
-    "990.f5e2de96.chunk.js.map": "/static/js/990.f5e2de96.chunk.js.map"
+    "main.56ff827d.css.map": "/static/css/main.56ff827d.css.map",
+    "main.e89d7c16.js.map": "/static/js/main.e89d7c16.js.map",
+    "990.4fe1ba67.chunk.css.map": "/static/css/990.4fe1ba67.chunk.css.map",
+    "990.efeab1ce.chunk.js.map": "/static/js/990.efeab1ce.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d37528bd.css",
-    "static/js/main.e2723752.js"
+    "static/css/main.56ff827d.css",
+    "static/js/main.e89d7c16.js"
   ]
 }

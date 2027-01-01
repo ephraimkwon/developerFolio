@@ -2,25 +2,11 @@
 
 // To change portfolio colors globally go to the  _globalColor.scss file
 
-import emoji from "react-easy-emoji";
-import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
-
-// Splash Screen
-
-const splashScreen = {
-  enabled: false, // set false to disable splash screen
-  animation: splashAnimation,
-  duration: 2000 // Set animation duration as per your animation
-};
-
 // Summary And Greeting Section
-
-const illustration = {
-  animated: true // Set to false to use static SVG
-};
 
 const greeting = {
   username: "Ephraim Kwon",
+  photo: require("./assets/images/profile.jpg"),
   title: "Hi, I'm Ephraim",
   subTitle:
     "Software engineer at AT&T Labs building high-concurrency data systems in Java, Kafka, and Snowflake. Georgia Tech computer science graduate based in Atlanta.",
@@ -55,11 +41,11 @@ const skillsSection = {
   softwareSkills: [
     {
       category: "Languages",
-      skills: ["Java", "Python", "Go", "JavaScript", "C++", "SQL", "Shell", "Perl"]
+      skills: ["Java", "Python", "Go", "JavaScript", "SQL", "Shell"]
     },
     {
       category: "Data",
-      skills: ["Kafka", "Snowflake", "Oracle", "DynamoDB", "Firebase"]
+      skills: ["Kafka", "Snowflake", "Oracle", "PostGresSQL", "NoSQL"]
     },
     {
       category: "Web",
@@ -100,9 +86,10 @@ const workExperiences = {
       date: "September 2024 – Present",
       desc: "High-concurrency data processing systems",
       descBullets: [
+        "Design and deploy Airflow DAGs to orchestrate data pipelines for processing and storing large volumes of data from ATT Core Mobility and IoT networks",
         "Build high-concurrency bulk data processing systems in Java using multithreading and real-time socket programming",
         "Process and store large volumes of data with Kafka, Snowflake, Oracle SQL, and NoSQL databases",
-        "Automate processes with Python, Perl, and shell scripts"
+        "Automate processes with Python, and shell scripts"
       ]
     },
     {
@@ -200,20 +187,16 @@ const resumeSection = {
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: "Contact Me",
   subtitle:
     "Want to discuss a project or reach out for opportunities? My inbox is open!",
   number: "",
   email_address: "ephraim.kwon@gmail.com",
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
-
 export {
-  illustration,
   greeting,
   socialMediaLinks,
-  splashScreen,
   skillsSection,
   educationInfo,
   workExperiences,
@@ -221,6 +204,5 @@ export {
   bigProjects,
   achievementSection,
   contactInfo,
-  isHireable,
   resumeSection
 };
