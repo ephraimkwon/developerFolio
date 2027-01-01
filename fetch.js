@@ -29,27 +29,7 @@ if (USE_GITHUB_DATA === "true") {
     bio
     avatarUrl
     location
-    pinnedItems(first: 6, types: [REPOSITORY]) {
-      totalCount
-      edges {
-          node {
-            ... on Repository {
-              name
-              description
-              forkCount
-              stargazerCount
-              url
-              id
-              diskUsage
-              primaryLanguage {
-                name
-                color
-              }
-            }
-          }
-        }
-      }
-    }
+  }
 }
 `
   });

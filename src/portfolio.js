@@ -22,9 +22,8 @@ const illustration = {
 const greeting = {
   username: "Ephraim Kwon",
   title: "Hi, I'm Ephraim",
-  subTitle: emoji(
-    "A curious New Grad Full Stack Software Developer 🚀 I have experience working with Python / Java / ReactJS / Go / Docker and many other cool technologies and frameworks!"
-  ),
+  subTitle:
+    "Software engineer at AT&T Labs building high-concurrency data systems in Java, Kafka, and Snowflake. Georgia Tech computer science graduate based in Atlanta.",
   resumeLink:
     "https://ephraim-kwon-resume-bucket.s3.us-east-2.amazonaws.com/Ephraim_Kwon_Resume.pdf", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
@@ -46,62 +45,30 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "NEW GRAD FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  subTitle: "Backend, data, and full-stack development",
   skills: [
-    emoji(
-      "⚡ Sr Specialist Member of Technical Staff @ AT&T"),
-    emoji("⚡ Passionate about learning new technologies such as Cloud Computing, high-concurrency bulk data processing, and AI"),
-    emoji(
-      "⚡ Constantly learning new things!"
-    )
+    "Data processing: high-concurrency Java systems using multithreading, real-time sockets, and Kafka",
+    "Full-stack development: web and mobile apps, from a React and Python AI chatbot to a cross-platform app for a nonprofit",
+    "Cloud: this site runs on AWS, using S3, CloudFront, and a Go Lambda backed by DynamoDB"
   ],
-
-  /* Make Sure to include correct Font Awesome Classname to view your icon
-https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "Python",
-      fontAwesomeClassname: "fab fa-python"
+      category: "Languages",
+      skills: ["Java", "Python", "Go", "JavaScript", "C++", "SQL", "Shell", "Perl"]
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
+      category: "Data",
+      skills: ["Kafka", "Snowflake", "Oracle", "DynamoDB", "Firebase"]
     },
     {
-      skillName: "Golang",
-      fontAwesomeClassname: "fab fa-google"
+      category: "Web",
+      skills: ["React", "Node.js", "Material UI"]
     },
     {
-      skillName: "React",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "AWS",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "Docker",
-      fontAwesomeClassname: "fab fa-docker"
-    },
-    {
-      skillName: "Nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-
-    {
-      skillName: "Firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-
+      category: "Cloud and tools",
+      skills: ["AWS", "Docker", "Linux", "SonarQube"]
+    }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -121,27 +88,6 @@ const educationInfo = {
   ]
 };
 
-// Your top 3 proficient stacks/tech experience
-
-const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
-  experience: [
-    {
-      Stack: "Backend", //Insert stack or technology you have experience in
-      progressPercentage: "80%" //Insert relative proficiency in percentage
-    },
-    {
-      Stack: "Front-End Design",
-      progressPercentage: "70%"
-    },
-    {
-      Stack: "Programming",
-      progressPercentage: "60%"
-    }
-  ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
-};
-
 // Work experience section
 
 const workExperiences = {
@@ -152,11 +98,11 @@ const workExperiences = {
       company: "AT&T Labs",
       companylogo: require("./assets/images/att.png"),
       date: "September 2024 – Present",
-      desc: "Sr Specialist MTS @ AT&T Labs",
+      desc: "High-concurrency data processing systems",
       descBullets: [
-        "Building high-concurrency bulk data processing systems using multithreading and real-time socket programming using Java",
-        "Utilizing big data tools such as Kafka, NoSQL databases, Snowflake, and Oracle SQL in order to process and store large volumes of data",
-        "Writing Python/Perl/Shell scripts to automate processes"
+        "Build high-concurrency bulk data processing systems in Java using multithreading and real-time socket programming",
+        "Process and store large volumes of data with Kafka, Snowflake, Oracle SQL, and NoSQL databases",
+        "Automate processes with Python, Perl, and shell scripts"
       ]
     },
     {
@@ -166,10 +112,10 @@ const workExperiences = {
       date: "February 2024 – September 2024",
       desc: "Software Engineer 1 @ NCR Voyix on the Fuel and Convenience Retail Team",
       descBullets: [
-        "Leveraged code quality technologies such as SonarQube to identify and resolve critical bugs, code smells,and security vulnerabilities within a large-scale C++ enterprise codebase",
+        "Leveraged code quality technologies such as SonarQube to identify and resolve critical bugs, code smells, and security vulnerabilities within a large-scale C++ enterprise codebase",
         "Conducted comprehensive code analysis, leading to the detection and remediation of 500+ code issues, resulting in a 30% reduction in technical debt, enhancing overall code quality and maintainability",
-        "Diagnosed and resolved complex bugs reported by large corporate clients in NCR Voyix’s point of salesystems, ensuring minimal downtime and operational efficiency",
-        "Utilized virtual machines and site lab environments to accurately reproduce and troubleshootcustomer-reported bugs, ensuring thorough analysis and effective solutions"
+        "Diagnosed and resolved complex bugs reported by large corporate clients in NCR Voyix’s point of sale systems, ensuring minimal downtime and operational efficiency",
+        "Utilized virtual machines and site lab environments to accurately reproduce and troubleshoot customer-reported bugs, ensuring thorough analysis and effective solutions"
       ]
     },
     {
@@ -189,8 +135,7 @@ const workExperiences = {
   ]
 };
 
-/* Your Open Source Section to View Your Github Pinned Projects
-To know how to get github key look at readme.md */
+// Contact section: shows your GitHub bio, photo and location from profile.json
 
 const openSource = {
   showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
@@ -200,8 +145,8 @@ const openSource = {
 // Some `big p`rojects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "Some projects I have worked on for real clients and personal development",
+  title: "Projects",
+  subtitle: "Client and personal work",
   projects: [
     {
       image: require("./assets/images/carries-closet.webp"),
@@ -211,17 +156,24 @@ const bigProjects = {
         {
           name: "Visit Website",
           url: "https://carriesclosetofga.org/"
+        },
+        {
+          name: "View Code",
+          url: "https://github.com/smhua/Carries-Closet-JIC2300"
         }
-        //  you can add extra buttons here.
       ]
     },
     {
       image: require("./assets/images/aws.png"),
       projectName: "Personal Cloud Portfolio",
-      projectDesc: "My personal journey learning about Cloud Services like AWS and creating my own personal porfolio website",
+      projectDesc: "This website, built for the AWS Cloud Resume Challenge: a React site on S3 and CloudFront, deployed with GitHub Actions, with a view counter that runs on a Go Lambda and DynamoDB",
       footerLink: [
         {
-          name: "Read More",
+          name: "View Code",
+          url: "https://github.com/ephraimkwon/developerFolio"
+        },
+        {
+          name: "About the Challenge",
           url: "https://cloudresumechallenge.dev/docs/the-challenge/aws/"
         }
       ]
@@ -264,7 +216,6 @@ export {
   splashScreen,
   skillsSection,
   educationInfo,
-  techStack,
   workExperiences,
   openSource,
   bigProjects,

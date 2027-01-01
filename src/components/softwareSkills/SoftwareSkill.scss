@@ -1,31 +1,27 @@
-@import "../../_globalColor";
-
-.dev-icons {
-  padding-left: 0;
-  list-style: none;
-  font-size: 3rem;
-  margin-bottom: 0px;
-  margin-top: 0px;
-  text-align: center;
+.skill-groups {
+  margin: 24px 0;
 }
 
-.software-skill-inline {
-  display: inline-block;
-  margin-right: 20px;
-  margin-bottom: 20px;
+.skill-group {
+  display: flex;
+  margin-bottom: 12px;
+  line-height: 1.5;
 }
 
-.software-skill-inline > i {
-  color: $subTitle;
+.skill-group > dt {
+  flex: 0 0 180px;
+  font-weight: 700;
 }
 
-.software-skill-inline > i:hover {
-  color: $skillsColor;
+.skill-group > dd {
+  margin: 0;
 }
-.software-skill-inline > p {
-  color: $subTitle;
-  font-size: 10px;
-}
-.software-skill-inline > i:hover ~ p {
-  color: $skillsColor;
+
+@media (max-width: 768px) {
+  .skill-group {
+    flex-direction: column;
+  }
+  .skill-group > dt {
+    flex-basis: auto;
+  }
 }
