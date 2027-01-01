@@ -26,7 +26,7 @@ const greeting = {
     "A curious New Grad Full Stack Software Developer 🚀 I have experience working with Python / Java / ReactJS / Go / Docker and many other cool technologies and frameworks!"
   ),
   resumeLink:
-    "Ephraim_Kwon_Resume.pdf", // Set to empty to hide the button
+    "https://ephraim-kwon-resume-bucket.s3.us-east-2.amazonaws.com/Ephraim_Kwon_Resume.pdf", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -233,46 +233,9 @@ const bigProjects = {
 // Achievement Section
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
-
-  achievementsCards: [
-    {
-      title: "Google Code-In Finalist",
-      subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
-      footerLink: [
-        {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        }
-      ]
-    },
-    {
-      title: "Google Assistant Action",
-      subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
-      footerLink: [
-        {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
-        }
-      ]
-    },
-  ],
+  title: "Achievements and Certifications",
+  subtitle: "",
+  achievementsCards: [], // Each card: {title, subtitle, image, imageAlt, footerLink: [{name, url}]}
   display: false // Set false to hide this section, defaults to true
 };
 

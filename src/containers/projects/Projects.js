@@ -49,10 +49,11 @@ export default function Projects() {
           <h1 className="project-title">My GitHub Projects</h1>
           <div className="repo-cards-div-main">
             {repo.map((v, i) => {
-              if (!v) {
+              if (!v || !v.node) {
                 console.error(
                   `Github Object for repository number : ${i} is undefined`
                 );
+                return null;
               }
               return (
                 <GithubRepoCard repo={v} key={v.node.id} isDark={isDark} />
