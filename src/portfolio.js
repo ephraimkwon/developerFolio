@@ -123,7 +123,7 @@ const workExperiences = {
   ]
 };
 
-// Contact section: shows your GitHub bio, photo and location from profile.json
+// Contact section: shows your GitHub bio from profile.json
 
 const openSource = {
   showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
@@ -193,6 +193,7 @@ const contactInfo = {
     "Want to discuss a project or reach out for opportunities? My inbox is open!",
   number: "",
   email_address: "ephraim.kwon@gmail.com",
+  location: "San Francisco Bay Area, CA" // Set to empty to hide
 };
 
 export {
