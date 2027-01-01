@@ -6,3 +6,7 @@
 *.webp binary
 *.woff binary
 
+*.ico binary
+*.pdf binary
+*.zip binary
+go_lambda/bootstrap binary
