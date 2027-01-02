@@ -11,6 +11,10 @@
 # production build (GitHub Actions builds and deploys it)
 /build
 
+# compiled view counter (GitHub Actions builds and deploys it)
+/go_lambda/bootstrap
+/go_lambda/bootstrap.zip
+
 
 # misc
 .DS_Store

@@ -22,8 +22,8 @@ afterEach(() => {
 
 const renderWithViewCount = async viewCountResponse => {
   global.fetch = url =>
-    url.includes("lambda-url")
-      ? viewCountResponse()
+    url.startsWith("/api/views")
+      ? viewCountResponse(url)
       : Promise.resolve({ok: false});
   await act(async () => {
     ReactDOM.render(<App />, container);
@@ -36,6 +36,17 @@ it("renders the page and the view count", async () => {
   );
   expect(container.querySelector("h1").textContent).toBe("Hi, I'm Ephraim");
   expect(container.querySelector("footer").textContent).toContain("1,234 views");
+});
+
+it("sends the link tag with the view", async () => {
+  window.history.pushState({}, "", "/?ref=resume");
+  let requested;
+  await renderWithViewCount(url => {
+    requested = url;
+    return Promise.resolve({ok: true, json: () => Promise.resolve(1)});
+  });
+  window.history.pushState({}, "", "/");
+  expect(requested).toBe("/api/views?ref=resume");
 });
 
 it("hides the view count when it can't be loaded", async () => {

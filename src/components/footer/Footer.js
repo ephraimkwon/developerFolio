@@ -11,6 +11,11 @@ export default function Footer() {
         .
       </p>
       <ViewCount className="footer-text subTitle" />
+      <p className="footer-text footer-note subTitle">
+        To count visits, this site records approximate location, network
+        provider, device type, browser, and referring link for about 12 months.
+        It doesn't store IP addresses or use cookies.
+      </p>
     </footer>
   );
 }

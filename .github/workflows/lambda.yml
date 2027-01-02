@@ -1,0 +1,59 @@
+name: Build and deploy view counter
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "go_lambda/**"
+      - ".github/workflows/lambda.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-view-counter
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: go_lambda
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache-dependency-path: go_lambda/go.sum
+
+      - run: go test ./...
+
+      - name: Build
+        env:
+          CGO_ENABLED: "0"
+          GOOS: linux
+          GOARCH: amd64
+        run: |
+          go build -trimpath -tags lambda.norpc -ldflags="-s -w" -o bootstrap .
+          zip bootstrap.zip bootstrap
+
+      - name: Deploy
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: us-east-2
+          LAMBDA_FUNCTION_NAME: ${{ secrets.LAMBDA_FUNCTION_NAME }}
+        run: |
+          if [ -z "$LAMBDA_FUNCTION_NAME" ]; then
+            echo "::error::Repository secret LAMBDA_FUNCTION_NAME is not set"
+            exit 1
+          fi
+          aws lambda update-function-code --function-name "$LAMBDA_FUNCTION_NAME" \
+            --zip-file fileb://bootstrap.zip --query LastUpdateStatus
+          aws lambda wait function-updated --function-name "$LAMBDA_FUNCTION_NAME"

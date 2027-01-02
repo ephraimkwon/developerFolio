@@ -5,6 +5,8 @@ on:
     branches: [master]
     paths-ignore:
       - "go_lambda/**"
+      - "infra/**"
+      - ".github/workflows/lambda.yml"
       - "**.md"
   workflow_dispatch:
 
